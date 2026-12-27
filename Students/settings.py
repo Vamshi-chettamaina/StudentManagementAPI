@@ -150,6 +150,11 @@ MAILERS = {
     },
 }
 
+# CORS_ALLOWED_ORIGINS = [
+#     "http://localhost:5173",
+# ]
+
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://react-dashboard-one-virid.vercel.app",
 ]
